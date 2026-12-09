@@ -3,7 +3,7 @@
 <link rel="icon" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Sora:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://provrsferreira-ops.github.io/demos/glossd/assets/css/app.css?v=1796839636"><link rel="stylesheet" href="/assets/app-theme.css?v=1796839637"></head>
+<link rel="stylesheet" href="https://provrsferreira-ops.github.io/demos/glossd/assets/css/app.css?v=1796857145"><link rel="stylesheet" href="/assets/app-theme.css?v=1796857146"></head>
 <body data-mode="admin"><header class="top"><div class="in"><a href="/"><span class="logo">aspeto<i>.</i><em>growth</em></span></a><div class="who hide" id="who"><span class="e">Signed in as <b id="whoEmail"></b></span><button class="btn ghost sm" id="logout">Log out</button></div></div></header>
 <section id="auth" class="auth hide"><div class="art"><img src="/img/sala_a.jpg" alt=""><div class="t"><span class="lbl">Admin</span><h1>Painel do estúdio.</h1><p>Cada imóvel que chega, as fotos originais e a entrega das fotos editadas, num só sítio.</p>
 <div class="pts"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Fotos originais de cada imóvel, prontas a descarregar</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Entrega em 48 horas</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>O imóvel nunca é alterado</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Todos os imóveis e fotos guardados aqui</div></div></div></div>
@@ -13,6 +13,8 @@
 <form id="authForm">
 <div class="f" data-up><label>Your name</label><input name="name" autocomplete="name"></div>
 <input type="hidden" name="who" value="team">
+<div class="f hide" data-up data-dir><label>Dealership name</label><input name="agency" maxlength="120" placeholder="e.g. Central Motors, Lisbon"><span class="small">Creates your team space. Invite your salespeople with a link and pay one plan for everyone.</span></div>
+<div class="msg ok hide" id="planNote"></div>
 <div class="row2" data-up><div class="f"><label>Empresa (opcional)</label><input name="company" autocomplete="organization"></div><div class="f"><label>WhatsApp (optional)</label><input name="whatsapp" type="tel" autocomplete="tel" placeholder="+351…"></div></div>
 <div class="f"><label>Email</label><input name="email" type="email" required autocomplete="email"></div>
 <div class="f"><label>Password</label><input name="password" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></div>
@@ -21,4 +23,4 @@
 </form></div></div></section><section id="dash" class="wrap hide"><div class="hello"><div><span class="lbl">Admin</span><h1>Painel do estúdio</h1></div><div class="acts"><button class="btn pri" id="pushBtn">Turn on notifications</button><button class="btn sec" onclick="location.reload()">Refresh</button></div></div><div class="ad-tabs" id="adTabs"></div><div class="ad-list" id="adList"></div></section>
 <script>window.GLOSSD_APP={adminBrand:'aspeto',url:'https://czpmrmyubbqofzcbmgdb.supabase.co',key:'sb_publishable_AdfnVFYozK79nudKomuxww_-924Ep-5',site:'https://provrsferreira-ops.github.io/demos/glossd/',aspetoApp:'https://aspetogrowth.com/app/',stripe:'https://buy.stripe.com/4gMeVd6bgdOX8PJ3hCfw40a'};</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
-<script src="https://provrsferreira-ops.github.io/demos/glossd/assets/js/app.js?v=1796839636"></script></body></html>
+<script src="https://provrsferreira-ops.github.io/demos/glossd/assets/js/app.js?v=1796857145"></script></body></html>

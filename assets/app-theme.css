@@ -19,3 +19,12 @@ h1,h2,h3{font-family:Montserrat,Inter,sans-serif}
 .s-received{color:#02332C}
 .auth .art .lbl{color:#FFEFB3}
 .auth .pts svg{color:#FFEFB3}
+/* Aspeto colours for parts shared with Glossd */
+.lv-badge.lv-3{background:linear-gradient(135deg,#02332C,#0F5A4D);color:#FFEFB3}
+.prevtag{background:#FFEFB3;color:#02332C}
+.sl-chips span.g{background:#E4EFE9;color:#02332C}
+.cyc button.on{background:#02332C;color:#fff}
+.cyc button.on span{color:#FFEFB3}
+.pc.best{border-color:#02332C;box-shadow:0 0 0 1px #02332C}
+.pc .tag{background:#02332C;color:#FFEFB3}
+.pk-on{color:#02332C}
